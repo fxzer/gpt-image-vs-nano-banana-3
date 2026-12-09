@@ -1,0 +1,276 @@
+[
+  {
+    "id": "01",
+    "slug": "minimal_fashion",
+    "title": "极简高级时装感角色插画",
+    "category": "热门风格与审美",
+    "source": "OpenNana (@VoxcatAI)",
+    "mode": "generate",
+    "prompt": "Generate an image in 9:16 vertical format:\nA tall adult woman with a sleek silver bob haircut, wearing a minimalist dark-teal asymmetric silk evening gown and subtle silver ear-cuff, translated into a high-fashion editorial illustration.\nClean and restrained image, low information density, large areas of negative space. A horizontal soft matte dark-charcoal cushion is embedded in the middle of the frame, the character is lying half on her side on the cushion, the body forming a smooth long arc, with the body flow echoing the direction of the cushion's edge. One hand naturally supports the side of the face, the other hand hangs naturally from the edge of the cushion, fingers relaxed, center of gravity clear, posture lazy, restrained, and elegant, with a calm editorial cover-like quality.\nThe background consists only of dark gray and muted slate-teal matte colored surfaces, unified, low-saturation, high-end, and quiet. Emphasis is placed on the fabric indentations, material tension, the direction of wrinkles, and the sense of body weight, making the depression of the cushion and the tension of the silk fabric more striking than complex accessories.\nSoft, clean studio lighting sculpting the delicate texture of skin, silk fabric, and contours, with pure shadows and clear edges. Overall effect: luxury brand concept poster × minimalist fashion cover × collector-grade character art illustration."
+  },
+  {
+    "id": "02",
+    "slug": "isometric_rooftop",
+    "title": "等距屋顶花园游戏场景",
+    "category": "热门风格与审美",
+    "source": "awesome-chatgpt-images-2-5-prompts (P041)",
+    "mode": "generate",
+    "prompt": "Generate an image in 1:1 aspect ratio: Draw an isometric game environment of a tiny rooftop greenhouse. Include a glass structure at back, three raised planting beds, one water barrel and a narrow timber walkway. Moss green, warm brick and pale glass palette; detailed hand-painted textures with clear navigable spaces. Keep the whole floating rooftop tile visible.\nConstraints: Consistent isometric angles, no text, no characters and no hidden crop at tile edges. Count exactly three raised beds across the entire tile; do not add small planter boxes or background beds."
+  },
+  {
+    "id": "03",
+    "slug": "skincare_poster",
+    "title": "澄光维稳精华商业海报",
+    "category": "热门风格与审美",
+    "source": "awesome-gpt-image",
+    "mode": "generate",
+    "prompt": "Create a high-end skincare e-commerce hero poster for \"澄光维稳精华\" (\"Clarifying Stabilizing Essence\"). The style should be clean, light-luxury, and strongly science-skincare oriented. In the center, place a semi-transparent frosted-glass essence bottle filled with golden liquid and subtle water-droplet reflections. Use an off-white to warm gray gradient background with liquid-flow elements and microscopic molecular-structure decoration.\n\nThe poster must include the following exact Chinese copy:\n\"澄光\"\n\"维稳精华\"\n\"修护屏障\"\n\"舒缓泛红\"\n\"细腻透亮\"\n\"第 2 代升级配方\"\n\"核心成分\"\n\"神经酰胺\"\n\"泛醇 B5\"\n\"积雪草提取物\"\n\"微囊脂质体\"\n\"适合人群\"\n\"敏感肌\"\n\"熬夜肌\"\n\"换季不稳定肌\"\n\"限时到手价 229 元\"\n\"买 1 送 3\"\n\"赠洁面 15ml\"\n\"赠精华 5ml\"\n\"赠面霜 10g\"\n\nFine print:\n\"实际效果因人而异，请坚持使用\"\n\nFocus on product selling points, pricing hierarchy, gift-list modules, product naming, and short functional phrases. The result should feel premium and not tacky or overly live-commerce styled."
+  },
+  {
+    "id": "04",
+    "slug": "noir_comic_panel",
+    "title": "粗粝黑白诺瓦侦探漫画分镜",
+    "category": "热门风格与审美",
+    "source": "nanobananaprompt.org",
+    "mode": "generate",
+    "prompt": "Generate a single comic book panel in landscape format, in a gritty, noir art style with high-contrast black and white inks. In the foreground, a detective in a trench coat stands under a flickering streetlamp, rain soaking his shoulders. In the background, the neon sign of a desolate bar reflects in a puddle. A caption box at the top reads \"The city was a tough place to keep secrets.\" The lighting is harsh, creating a dramatic, somber mood."
+  },
+  {
+    "id": "05",
+    "slug": "honeybee_pov",
+    "title": "蜜蜂 POV 超广角微距穿越花市",
+    "category": "极致视角与物理",
+    "source": "nanobananaprompt.org (@AllaAisling)",
+    "mode": "generate",
+    "prompt": "Generate an image: Honeybee POV. Ultra-tight fisheye FPV lens. Strong forward parallax at insect scale as a bee flies low through a vibrant early-morning outdoor flower market. Buckets of roses, sunflowers, lavender, eucalyptus along tight corridors between stalls. Speed blur along edges of frame, golden pollen particles bursting in sunlight, water droplets on petals, wet cobblestones, vendor aprons and paper wrapping blurred in motion. Soft diffused morning light, dew highlights, shallow depth of field focused sharply on a bright sunflower center ahead."
+  },
+  {
+    "id": "06",
+    "slug": "mixed_media_cafe",
+    "title": "混合媒介咖啡馆奇观",
+    "category": "极致视角与物理",
+    "source": "nanobananaprompt.org (@IqraSaifiii)",
+    "mode": "generate",
+    "prompt": "Generate a realistic photo of an everyday scene at a busy sunlit cafe serving breakfast. Seated in the foreground is a stylized 2D anime man with spiky blue hair eating croissants, one of the customers at a side table is a rough black-and-white graphite pencil sketch figure, and the barista behind the counter is a textured stop-motion claymation person, while the cafe interior, coffee machine, and other tables look completely photorealistic."
+  },
+  {
+    "id": "07",
+    "slug": "fastback_200kmh",
+    "title": "200 km/h 午夜蓝快背跑车贴地追拍",
+    "category": "极致视角与物理",
+    "source": "nanobananaprompt.org (@AllaAisling)",
+    "mode": "generate",
+    "prompt": "Generate an ultra-realistic automotive action photo: Midnight blue fastback muscle car banking hard left at high speed around a city boulevard curve at night. Body tilting aggressively into the lean, suspension compressed, tire sidewalls visibly deforming against asphalt. Camera locked low to bumper perspective rolling slightly with the chassis; sodium streetlights streak into bright horizontal light trails and building facades blur vertically, while the car silhouette remains razor-sharp with crisp glass tower reflections on glossy paint."
+  },
+  {
+    "id": "08",
+    "slug": "convenience_store_night",
+    "title": "便利店夏夜街拍",
+    "category": "极致视角与物理",
+    "source": "awesome-gpt-image",
+    "mode": "generate",
+    "prompt": "Create an ultra-realistic urban street group photo at a convenience store entrance at 10 PM summer night. 3-4 young people briefly chatting at the entrance, someone holding drinks, someone sitting on plastic outdoor chairs, someone standing looking at their phone. Bright white light streaming through the glass doors and windows, warm yellow street lights and distant car headlights outside. Characters wearing everyday clothes: T-shirts, shirts, shorts, jeans, sneakers. No internet celebrity styling. Faces and postures must look like real pedestrians, not overly polished. Environment must include real convenience store elements: freezer stickers, promotional posters, trash cans, entrance mats, glass reflections, shared bikes on roadside, water droplets from drink bottles on ground. The image should look like a very authentic life slice captured by a photographer in the city."
+  },
+  {
+    "id": "09",
+    "slug": "architect_dish_model",
+    "title": "建筑比例模型版日式拉面拆解",
+    "category": "微缩、品牌与产品",
+    "source": "nanobananaprompt.org (@AllaAisling)",
+    "mode": "generate",
+    "prompt": "Generate an image: Tonkotsu Ramen as a hyper-detailed architect's scale model. Every ingredient in miniature — built to make you hungry, not just precise. Broth as warm amber poured resin still appearing to move. Chashu pork slices in richly grained timber reading as perfectly seared. Noodles in fine coiled brass and ivory strands, nori in matte black architectural paper. Tiny architectural scale figures on the warm white base for proportion. Soft warm raking light catching every texture, steam in fine white silk. Top-down and isometric views side by side. Clean modernist drafting labels: \"[Ref. 01] PORK BELLY scale 1:10, grained walnut, slow-braised\" \"TONKOTSU RAMEN\" in clean sans-serif and \"A study in warm broth and structure\" in italic beneath. Mood: Tadao Ando meets Wes Anderson food photography, 4K tack sharp."
+  },
+  {
+    "id": "10",
+    "slug": "tideline_lamp",
+    "title": "TIDELINE 无线台灯广告主图",
+    "category": "微缩、品牌与产品",
+    "source": "awesome-chatgpt-images-2-5-prompts (P001)",
+    "mode": "generate",
+    "prompt": "Generate an image in 3:2 landscape aspect ratio: Art-direct an original TIDELINE portable lamp campaign. Put a squat midnight-blue metal base with an ivory disc shade and orange fabric pull tab on a coral stepped plinth. Light the underside warmly against a deep navy backdrop. Product occupies the right 60%; use spacious white typography at left: \"LIGHT, UNPLUGGED.\" and \"TIDELINE\". Photograph plausible anodized metal texture and soft shadows. Constraints: One lamp; no invented battery claims or extra text. Render only explicitly requested image text."
+  },
+  {
+    "id": "11",
+    "slug": "daily_grind_logo",
+    "title": "The Daily Grind 极简咖啡品牌 Logo",
+    "category": "微缩、品牌与产品",
+    "source": "nanobananaprompt.org",
+    "mode": "generate",
+    "prompt": "Create a modern, minimalist logo on a clean pure white background for a coffee shop called 'The Daily Grind'. The text should be in a clean, bold, geometric sans-serif font. The design should feature a simple, stylized icon of a coffee bean seamlessly integrated with the typography. Strict black and white color scheme, flat vector aesthetic, crisp edges."
+  },
+  {
+    "id": "12",
+    "slug": "tea_launch_poster",
+    "title": "山川茶事·山柚观音新品海报",
+    "category": "中文排版与海报",
+    "source": "awesome-gpt-image",
+    "mode": "generate",
+    "prompt": "Design a 3:4 vertical poster for a new Chinese trendy tea launch. Use a New Chinese visual style that feels light-luxury and restrained. The palette should be dark green, off-white, and gold, with rice-paper texture, elegant negative space, landscape accents, and modern layout design.\n\nMain subject:\na visually appealing cold-brew tea with tea leaves, citrus, ice cubes, and touches of gold foil.\n\nThe poster must accurately display the following exact Chinese copy:\n\"山川茶事\"\n\"山柚观音\"\n\"冷泡系列\"\n\"新品上市\"\n\"一口清醒，半城入夏\"\n\"限定尝鲜价\"\n\"中杯 16 元\"\n\"大杯 19 元\"\n\"门店活动\"\n\"第二杯半价\"\n\"加 3 元升级轻乳版\"\n\"每日前 100 名赠限定杯套\"\n\"推荐风味\"\n\"观音茶底 / 西柚果香 / 轻乳云顶 / 冰感回甘\"\n\"活动时间 4月20日 至 5月10日\"\n\"扫码点单\"\n\"SHANCHUAN TEA\"\n\nFine print:\n\"图片仅供参考，请以门店实际售卖为准\"\n\nMaintain a clear promotional hierarchy while keeping the overall feeling sophisticated rather than cheap or overly e-commerce-like. Pay special attention to small text, numbers, prices, info modules, and Chinese typography aesthetics."
+  },
+  {
+    "id": "13",
+    "slug": "dense_chinese_menu",
+    "title": "高密度中文排版压测（茶馆菜单）",
+    "category": "中文排版与海报",
+    "source": "awesome-gpt-image (Dense Chinese Layout)",
+    "mode": "generate",
+    "prompt": "Generate a 3:4 vertical photograph of an authentic, neatly printed traditional Chinese teahouse menu card on textured cream rice paper lying on a wooden table. Dense, crisp Simplified Chinese layout in clear grid columns including header \"云栖茶社 · 四季茶单\", section headings \"经典名茶\" \"冷萃果茶\" \"手工茶点\", and at least 18 specific named items with prices (such as 西湖龙井 48元, 武夷大红袍 58元, 茉莉银针 38元, 桂花乌龙 32元, 冰萃白桃乌龙 28元, 绿豆冰糕 18元, 桂花糖藕 22元, 山药茯苓糕 20元) plus a bottom notice \"茶位费每位 6 元 · 可免费续水 · 欢迎扫码点单\". Sharp typography, realistic paper grain, zero garbled characters."
+  },
+  {
+    "id": "14",
+    "slug": "chinese_prescription",
+    "title": "手写中文处方笺",
+    "category": "中文排版与海报",
+    "source": "awesome-gpt-image",
+    "mode": "generate",
+    "prompt": "Generate a realistic overhead photo of a handwritten Traditional Chinese Medicine prescription slip lying on a doctor's wooden clinic desk next to a fountain pen. Printed header \"中医门诊处方笺\" with patient fields (姓名：林晓，性别：女，年龄：28岁，科别：中医内科), handwritten realistic dark-blue ink cursive-yet-legible Chinese herbal medicine names and dosages (黄芪 15g、党参 12g、白术 10g、茯苓 15g、陈皮 9g、甘草 6g，共7剂，水煎服), plus a realistic red circular hospital clinic stamp at the bottom right. Natural lighting and authentic paper texture."
+  },
+  {
+    "id": "15",
+    "slug": "world_time_clocks",
+    "title": "世界时间模拟挂钟墙",
+    "category": "信息图与逻辑推理",
+    "source": "awesome-gpt-image (@Angaisb_)",
+    "mode": "generate",
+    "prompt": "It's 10 AM in Los Angeles, 11 AM in Denver, 12 PM in Chicago, 1 PM in New York, 6 PM in London, and 2 AM in Tokyo. Render a wall with different analog clocks, each showing the correct time for its city, with the city label below each clock."
+  },
+  {
+    "id": "16",
+    "slug": "museum_disassembly",
+    "title": "博物志风格中文拆解图（宋代青瓷茶具）",
+    "category": "信息图与逻辑推理",
+    "source": "awesome-gpt-image",
+    "mode": "generate",
+    "prompt": "Please automatically generate a \"museum catalog-style Chinese disassembly infographic\" based on the subject: 宋代龙泉青瓷茶盏与茶筅套装.\n\nCombine a realistic main visual, structural disassembly, Chinese annotations, material descriptions, pattern meanings, color meanings, and core feature summaries. Style: national museum exhibition boards and cultural thematic infographics, rather than ordinary posters or e-commerce pages. Background uses off-white and silk-white paper textures, making the overall look premium, restrained, and collectible.\n\nLayout:\n- Top: Chinese main title + subtitle + brief introduction\n- Left: Structural disassembly area with Chinese lead lines annotating key components (盏口、莲瓣纹外壁、圈足、竹制茶筅穗等) and close-up details\n- Upper right: Material & glaze texture area (龙泉梅子青釉面开片纹理样本)\n- Middle right: Color palette & cultural meaning area\n- Bottom: Tea-whisking workflow & core feature summary\nAll text must be in Simplified Chinese, clear, neat, and readable, without garbled characters or English."
+  },
+  {
+    "id": "17",
+    "slug": "gaokao_math_paper",
+    "title": "2026 高考数学试卷仿真复刻",
+    "category": "信息图与逻辑推理",
+    "source": "awesome-gpt-image (@MrLarus)",
+    "mode": "generate",
+    "prompt": "Generate a realistic overhead photograph of a printed 2026 National College Entrance Examination (Gaokao) Mathematics test paper (2026年普通高等学校招生全国统一考试数学试题) on a clean school desk. Authentic Chinese exam paper formatting: sealed-line margin on the left (装订线), bold header, section headings \"一、选择题：本题共8小题，每小题5分，共40分\", crisp printed Chinese math problem text with mathematical equations and a clean geometry diagram, and a pencil resting alongside the paper."
+  },
+  {
+    "id": "18",
+    "slug": "wechat_phone_photo",
+    "title": "手机屏摄微信聊天界面",
+    "category": "UI 截图与游戏",
+    "source": "awesome-gpt-image (@Gorden_Sun)",
+    "mode": "generate",
+    "prompt": "Generate an image, aspect ratio 3:4. A real-life smartphone photo, with the phone screen displaying a WeChat chat interface in Chinese dialogue, featuring chat bubbles and a Word document attachment. The interface has green and gray bubbles. The screen shows obvious fingerprints, smudges, and scratches. The glass has strong reflections and a direct light source creating glare. The frame is slightly tilted, handheld shot, natural ambient light, imperfect composition, strong sense of realism, casual everyday snapshot, high detail, 4K. The dialogue is between a boss and an employee: the employee sends a file to the boss, and the boss replies that they will take a look first."
+  },
+  {
+    "id": "19",
+    "slug": "black_myth_wukong",
+    "title": "黑神话：悟空 实机对战画面",
+    "category": "UI 截图与游戏",
+    "source": "awesome-gpt-image",
+    "mode": "generate",
+    "prompt": "Generate a Black Myth: Wukong game scene where Wukong is knocked away by Erlang Shen, realistic Unreal Engine 5 next-gen action RPG screenshot with dynamic sparks, misty mountain temple ruins, subtle game HUD health and stamina bars in the bottom-left corner."
+  },
+  {
+    "id": "20",
+    "slug": "pixel_100_items",
+    "title": "100 格像素道具图标矩阵",
+    "category": "UI 截图与游戏",
+    "source": "awesome-gpt-image (@ProperPrompter)",
+    "mode": "generate",
+    "prompt": "Create a single image in 1:1 square format containing a neat 10x10 grid of 100 completely unique 16-bit RPG pixel art items (potions, swords, fruits, keys, books, gems, tools, shields), each separated cleanly inside its own cell with a crisp readable short label beneath."
+  },
+  {
+    "id": "21",
+    "slug": "anime_16_expressions",
+    "title": "16 宫格动漫角色表情表",
+    "category": "角色一致性与特色能力",
+    "source": "awesome-gpt-image",
+    "mode": "generate",
+    "prompt": "Create a 16-panel expression grid of a silver-haired, blue-eyed anime girl wearing a dark navy school blazer. Her face shape, hairstyle, and clothing must remain highly consistent across all 16 panels. The 16 expressions should include: happy, sad, angry, surprised, shy, speechless, mischievous grin, contemplative, curious, proud, wronged, disdainful, confused, scared, crying, and a heart-eyes expression, with clean labels below each panel."
+  },
+  {
+    "id": "22",
+    "slug": "transparent_sticker",
+    "title": "可商用贴纸与透明背景边缘测试",
+    "category": "角色一致性与特色能力",
+    "source": "nanobananaprompt.org",
+    "mode": "generate",
+    "prompt": "Generate a kawaii-style die-cut sticker of a happy red panda wearing a tiny bamboo hat and munching on a green bamboo leaf. Bold clean outlines, crisp cel-shading, vibrant colors, isolated cleanly on a transparent background (or pure solid white cutout with zero background clutter and a clean white die-cut sticker border)."
+  },
+  {
+    "id": "23",
+    "slug": "hex_color_control",
+    "title": "精准十六进制色号控色测试",
+    "category": "角色一致性与特色能力",
+    "source": "Benchmark Custom",
+    "mode": "generate",
+    "prompt": "Generate a clean studio product photograph in 1:1 aspect ratio: A minimalist matte ceramic vase colored in exact hex #BB800C (rich warm amber-ochre gold) resting on a smooth stone slab colored in exact hex #1D3557 (deep slate navy blue), against a clean neutral light gray #EAECEF studio backdrop. Soft diffused directional lighting, natural contact shadows, no text, no extra props."
+  },
+  {
+    "id": "24",
+    "slug": "multi_turn_lamp_edit",
+    "title": "连续 2 轮局部精修抗崩坏测试",
+    "category": "角色一致性与特色能力",
+    "source": "awesome-chatgpt-images-2-5-prompts (P001 Follow-up)",
+    "mode": "multi_turn",
+    "prompt": "Generate an image in 3:2 landscape aspect ratio: Art-direct an original TIDELINE portable lamp campaign. Put a squat midnight-blue metal base with an ivory disc shade and orange fabric pull tab on a coral stepped plinth. Light the underside warmly against a deep navy backdrop. Product occupies the right 60%; use spacious white typography at left: \"LIGHT, UNPLUGGED.\" and \"TIDELINE\". Photograph plausible anodized metal texture and soft shadows.",
+    "followups": [
+      "Change only the lamp base color to muted jade green (#5F8D7B). Preserve its cylindrical shape and anodized metal texture. Keep the ivory shade, orange pull tab, typography (\"LIGHT, UNPLUGGED.\" and \"TIDELINE\"), coral plinth, deep navy background, and camera angle completely unchanged.",
+      "Now keep the muted jade green base and everything else identical, and replace only the headline text \"LIGHT, UNPLUGGED.\" with \"QUIET LIGHT.\" in the exact same white font and position."
+    ]
+  },
+  {
+    "id": "25",
+    "slug": "rainy_window_portrait",
+    "title": "1:1 雨夜双光源眼镜人像写实",
+    "category": "新增硬核与前端UI压测",
+    "source": "User Custom (@star_flow_ai)",
+    "mode": "generate",
+    "prompt": "1:1 方形构图，极致写实的人像摄影，具有电影剧照般的叙事感与真实物理光学质感。\n\n【人物与神态】\n一位约 26 岁的成年东亚女性，拥有自然出众的容貌与清冷、知性的气质。面部轮廓柔和而富有立体感，眉眼舒展，鼻梁精致，唇形自然，五官比例协调，保留真实人类面部轻微的不对称特征。\n深棕近黑的长发松散地垂落在肩头，部分发丝被雨夜的湿气微微打湿，几缕碎发掠过额头与耳侧。近乎素颜，仅有极淡的自然妆容。\n她安静地望向镜头，眼神带着几分疲倦、沉思与疏离，表情松弛，仿佛摄影师无意间捕捉到一个私人而安静的瞬间。\n\n【场景与构图】\n深夜，城市高层公寓的落地窗前。玻璃上布满大小不一的雨珠与缓慢滑落的水痕，远处建筑灯光在雨幕中形成朦胧的散景。\n人物以胸部以上的近景呈现，身体自然侧向窗户，头部轻轻转向镜头。采用略微偏离画面中心的构图，保留适量环境空间，营造安静、克制的电影氛围。\n\n【真实双光源】\n整个场景仅由两个有效光源照亮：\n• 左前方是一盏低色温的复古钨丝阅读灯，散发柔和的蜂蜜琥珀色光线，照亮人物的眼睛、鼻梁、嘴唇与部分面部轮廓。\n• 右后方是透过雨窗进入室内的冷青色城市霓虹光，沿着肩线、耳廓与发丝形成细腻的轮廓光。\n两种光线遵循真实的空间位置、照射方向与距离衰减规律。面部明暗自然过渡，暗侧保留丰富但不过度提亮的细节。所有投影、反射与高光必须具有统一的物理逻辑。\n不使用第三光源、摄影棚补光或人工光晕。\n\n【眼镜与光学细节】\n佩戴一副极细的钛金属椭圆形眼镜，镜框轻薄，具有真实的金属微反光。\n透明镜片准确反射室内暖色灯光与窗外冷色光线，反射的位置、角度和亮度符合镜片曲率与实际光源的空间关系。\n透过镜片能够清楚观察双眼，不出现不合理的眼球放大、面部扭曲或遮挡视线的强烈反光。\n虹膜纹理、瞳孔、睫毛与湿润的眼睑边缘清晰自然，眼神光与场景中的两个实际光源保持一致。\n\n【姿态与人体结构】\n一只手自然抬起，指尖轻触眼镜镜腿与太阳穴附近，手腕放松，其余手指呈自然弯曲状态。\n手部必须具有正确的五指结构、关节比例、指甲形状及皮肤纹理。指尖与镜框、皮肤接触时，呈现合理的遮挡关系、轻微形变与接触阴影。\n\n【皮肤与服装材质】\n保留未经美颜处理的真实肌肤质感：细小毛孔、柔软绒毛、轻微肤色不均、鼻尖与面颊的自然泛红，以及眼周细微的皮肤纹理。\n皮肤呈现符合真实人体组织的次表面散射效果，带有适度的自然油脂反光，高光柔和，不产生塑料或蜡质表面。\n身穿宽松的燕麦灰色羊绒针织衫，衣领略微松弛，纱线交织结构、细小纤维、自然起伏与重力形成的褶皱清晰可辨。\n\n【摄影参数与色彩】\n模拟全画幅专业相机拍摄，85mm 定焦人像镜头，f/1.8 光圈，ISO 800，1/125s 快门。\n焦点精确锁定距离镜头最近的眼睛，景深由面部向耳侧、肩部及背景自然衰减，呈现真实的镜头焦外特性。\n采用低饱和度电影调色，暖琥珀与冷青色形成克制的色温对比。保留细微胶片颗粒、柔和高光过渡与富有层次的暗部。\n最终画面应当像一张由专业摄影师在真实夜景环境下拍摄的人像作品，兼具自然美感、情绪张力、真实材质与可信的物理光照。\n\n【负面约束】\n禁止塑料皮肤、蜡像质感、过度磨皮、美颜滤镜、模板化网红脸、夸张五官、过度对称、浓妆、虚假睫毛、过度锐化、HDR 效果、过饱和色彩、人工光晕、错误镜片反射、光源与阴影矛盾、手指畸形、多余肢体、背景虚化断层、3D 渲染感及 AI 插画感。"
+  },
+  {
+    "id": "26",
+    "slug": "frontend_ui_design",
+    "title": "前端 UI 设计：跨端 Liquid Glass 3D 设计系统总览板",
+    "category": "新增硬核与前端UI压测",
+    "source": "Benchmark Custom (Inspired by Liquid Glass Agency + Design System Specimen)",
+    "mode": "generate",
+    "prompt": "Create a 16:9 ultra-crisp Figma-style UI Design System & Product Showcase presentation board for an original spatial 3D lighting and shader web studio named \"AETHERIA 3D\". Dark obsidian slate backdrop (#07090E) with subtle deep-cobalt and warm-amber volumetric glow behind frosted liquid-glass surfaces.\n\nOrganize the 16:9 canvas into three razor-sharp, strictly aligned zones with generous whitespace:\n1. Main Left Panel (58% width): A full desktop web application window featuring:\n   - Translucent liquid-glass left sidebar (items: \"Scenes\", \"Ray Tracing\", \"Materials\", \"Lighting\", \"Export\") with delicate 1px inset top highlights (rgba(255,255,255,0.14)).\n   - Center 3D viewport showing a floating, hyper-detailed translucent crystal-glass Möbius torus refracting cyan (#38BDF8) and amber (#F59E0B) studio key lights above a clean dark perspective grid, plus floating shader telemetry pills (\"IOR 1.52\", \"60 FPS\", \"4K PATH TRACED\").\n   - Top header bar pairing italic editorial serif title \"Refraction Lab\" (Instrument Serif style) with crisp geometric sans-serif controls (Inter style) and a glowing pill CTA \"Render Scene\".\n2. Center-Right Floating Device (20% width): A sleek borderless mobile companion app screen in vertical card frame synchronized with the 3D scene, displaying a circular HDRI light-rig azimuth dial, material sphere preview thumbnails, and tactile frosted-glass camera controls.\n3. Far-Right Design System Spec Column (22% width): A structured mini UI kit panel showing:\n   - Exact color token swatches with legible hex labels (#07090E, #111827, #38BDF8, #F59E0B, #E2E8F0).\n   - Typography hierarchy specimen (H1 Serif 48px, Body Sans 14px, Mono 12px).\n   - Four interactive button states (Default, Hover, Active, Disabled) and toggle switches.\n\nStrict Swiss grid alignment, zero overlapping text, authentic translucent glass refraction over the 3D object, flat editorial Figma presentation without tilted camera distortion. Target aspect ratio: 16:9."
+  },
+  {
+    "id": "27",
+    "slug": "waveforge_audio_ui",
+    "title": "网页端硬件拟物音频母带控制台 UI",
+    "category": "新增硬核与前端UI压测",
+    "source": "Benchmark Custom (Inspired by X Figma UI trend)",
+    "mode": "generate",
+    "prompt": "Generate a 16:9 desktop web UI design showcase of a minimalist dark-mode audio mastering studio web app called \"WAVEFORGE\". Left slim navigation rail with crisp vector icons; center multi-track spectral waveform visualizer with glowing amber (#F59E0B) and teal (#14B8A6) frequency curves and timecode ruler; right inspector panel featuring tactile skeuomorphic rotary EQ knobs with realistic brushed-aluminum metallic highlights, LED ring indicators, and crisp sans-serif labels (\"-12.4 dB\", \"48 kHz\", \"LIMITER ON\", \"LUFS -14.0\"). Subtle dark glassmorphism cards, razor-sharp UI typography, zero garbled text."
+  },
+  {
+    "id": "28",
+    "slug": "exploded_camera",
+    "title": "透明探索版旁轴相机悬浮爆炸分解图",
+    "category": "新增硬核与前端UI压测",
+    "source": "Benchmark Custom (Exploded Engineering Diagram)",
+    "mode": "generate",
+    "prompt": "Generate a 16:9 horizontal studio industrial product exploded view of a classic silver-and-black rangefinder film camera floating cleanly along a single diagonal axis over a matte light-gray (#F3F4F6) studio backdrop. All internal mechanical and optical assemblies — brushed brass top plate, multi-element glass lens optics, titanium focal-plane shutter curtain, film advance lever, and translucent smoke-gray polycarbonate grip — are cleanly separated in space with fine technical leader lines and crisp bilingual Chinese/English callouts (\"光学镜片组 Lens Group\", \"机械快门 Mechanical Shutter\", \"黄铜顶盖 Brass Top\", \"卷片拨杆 Advance Lever\"). Soft architectural studio lighting, engineering-grade precision."
+  },
+  {
+    "id": "29",
+    "slug": "vinyl_pvc_sleeve",
+    "title": "透明 PVC 封套黑胶唱片与薄膜反光",
+    "category": "新增硬核与前端UI压测",
+    "source": "Benchmark Custom (Typography & Transparent Wrap)",
+    "mode": "generate",
+    "prompt": "Generate a 1:1 overhead studio photograph of a fictional indie synth-pop vinyl record sleeve titled \"MIDNIGHT TELEMETRY\" by \"STARFLOW\" tucked inside a slightly crinkled clear glossy PVC outer protective bag on a warm walnut wood table. Bold Swiss modernist typography printed directly on matte textured off-white cardboard underneath the plastic, paired with a minimalist geometric crimson-and-black soundwave graphic and a small hand-placed yellow price sticker (\"¥198 · LIMITED\") stuck onto the outside of the PVC bag. Natural softbox reflection glinting realistically across the thin plastic sleeve wrinkles, authentic cardboard fiber grain and tiny dust specks."
+  },
+  {
+    "id": "30",
+    "slug": "cliff_library_section",
+    "title": "现代极简混凝土悬崖书屋昼夜双拼剖面",
+    "category": "新增硬核与前端UI压测",
+    "source": "Benchmark Custom (Architectural Section Split)",
+    "mode": "generate",
+    "prompt": "Generate a 3:2 landscape architectural visualization splitting a cantilevered minimalist raw-concrete cliffside library overlooking the ocean into a seamless left-vs-right cross-section: the left half shows golden sunset warm interior lighting inside a cozy double-height wooden bookshelf reading room with floor-to-ceiling glass reflecting the amber sea; the right half transitions cleanly into a rainy midnight cool-blue cutaway structural section showing exposed concrete slabs, spiral steel staircase, waterproof roof drainage, and rain streaking down the outer facade. Architectural photography meets precision CAD section clarity, no text labels."
+  }
+]
